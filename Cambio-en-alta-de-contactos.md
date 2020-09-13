@@ -2,7 +2,7 @@
 **Descripción:** Como administrador de la agenda puedo dar de alta un contacto para poder utilizar su información con posterioridad.   
 
 Tipo de user story: cambio  
-Esfuerzo estimado: 2hrs  
+Esfuerzo estimado: 8hrs  
 Tamaño: S   
 Prioridad: Alta
 
